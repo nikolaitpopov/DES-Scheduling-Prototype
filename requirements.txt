@@ -1,0 +1,7 @@
+salabim>=23.3.0
+numpy>=1.24
+pandas>=2.0
+greenlet>=3.0
+openpyxl
+plotly
+ortools>=9.8
