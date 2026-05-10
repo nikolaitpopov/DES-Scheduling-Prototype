@@ -1,7 +1,28 @@
+# Core simulation and optimization
 salabim>=23.3.0
+ortools>=9.8
+
+# Data handling
 numpy>=1.24
 pandas>=2.0
-greenlet>=3.0
 openpyxl
+
+# Visualization
 plotly
-ortools>=9.8
+
+# AAS (Asset Administration Shell)
+basyx-python-sdk
+
+# API
+fastapi
+uvicorn
+pydantic
+
+# HTTP client
+requests
+
+# Other dependencies
+greenlet>=3.0
+
+# Testing
+pytest
